@@ -65,6 +65,7 @@ a { color: var(--navy); }
 }
 .nav-inner { display: flex; align-items: center; gap: 32px; height: 56px; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 600; letter-spacing: -0.02em; }
+.brand-logo { height: 36px; width: auto; display: block; }
 .nav-links { display: flex; gap: 24px; margin-left: auto; }
 .nav-links a, .lang { color: var(--ink); text-decoration: none; font-size: .9375rem; }
 .nav-links a:hover, .lang:hover { color: var(--navy); }
