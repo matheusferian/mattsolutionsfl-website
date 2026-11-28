@@ -8,8 +8,8 @@
   --paper: #ffffff;
   --desk: #f5f5f7;
   --rule: #d2d2d7;
-  --navy: #0d2257;         /* 15.2:1 on white */
-  --navy-hover: #1a3478;
+  --navy: #1b1f26;         /* brand graphite, 16.3:1 on white */
+  --navy-hover: #2c323d;
   --done: #1e7f43;         /* 5.0:1 on white */
   --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
