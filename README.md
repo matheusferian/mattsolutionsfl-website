@@ -4,7 +4,7 @@ Static website for **Matt Solutions & Services LLC**, a computer repair and IT s
 
 **Live site:** [mattsolutionsfl.com](https://mattsolutionsfl.com)  
 **Phone:** (561) 571-5637  
-**Email:** mattsolutionsfl@gmail.com
+**Email:** info@mattsolutionsfl.com
 
 ---
 
