@@ -1,4 +1,4 @@
-/* Pit Stop Automotive, private preview by Matt Solutions (v7). Vanilla JS, no dependencies. */
+/* Pit Stop Automotive, private preview by Matt Solutions (v8). Vanilla JS, no dependencies. */
 (function () {
   'use strict';
   var root = document.documentElement;
@@ -149,7 +149,7 @@
     var load3D = function () {
       if (window.PitStopHero3D) { start3D(); return; }
       var sc = document.createElement('script');
-      sc.src = 'js/hero3d.js?v=7';
+      sc.src = 'js/hero3d.js?v=8';
       sc.async = true;
       sc.onload = function () { start3D(); };
       sc.onerror = fail;
@@ -235,6 +235,23 @@
       }, { threshold: 0.6 });
       hio.observe(frame);
     }
+  }
+
+  /* ---------- Cinematic breaks: settle once when they scroll in ---------- */
+  if (hasIO && !reduce) {
+    var cio = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.classList.add('is-in');
+        cio.unobserve(e.target);
+      });
+    }, { threshold: 0.18 });
+    document.querySelectorAll('[data-cine]').forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight && r.bottom > 0) return; /* already on screen: no hide-then-show */
+      el.classList.add('is-armed');
+      cio.observe(el);
+    });
   }
 
   /* ---------- Quote form: preview only, nothing is sent ---------- */

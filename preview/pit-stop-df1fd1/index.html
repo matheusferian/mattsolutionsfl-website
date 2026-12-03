@@ -20,7 +20,7 @@ if(l==='pt'){d.lang='pt-BR';d.className+=' i18n-wait';setTimeout(function(){d.cl
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wdth,wght@50..125,300..800&family=Geist:wght@400..600&display=swap">
 <link rel="preload" as="image" href="img/mclaren-950.webp" imagesrcset="img/mclaren-640.webp 640w, img/mclaren-950.webp 950w" imagesizes="(min-width: 768px) 64vw, 100vw" type="image/webp" fetchpriority="high">
-<link rel="stylesheet" href="css/site.css?v=7">
+<link rel="stylesheet" href="css/site.css?v=8">
 </head>
 <body>
 <a class="skip" href="#main" data-pt="Ir para o conteúdo">Skip to content</a>
@@ -80,6 +80,17 @@ if(l==='pt'){d.lang='pt-BR';d.className+=' i18n-wait';setTimeout(function(){d.cl
   <p class="hero-skip" aria-hidden="true" data-pt="Toque pra pular">Tap to skip</p>
 </section>
 
+<!-- CINEMATIC BREAK 1: 3D render of the hex studio (illustrative, not his work) -->
+<figure class="cine cine-a" data-cine>
+  <picture>
+    <source media="(max-width: 767px)" type="image/webp" srcset="img/render-hero-portrait-800.webp 800w, img/render-hero-portrait-1200.webp 1200w" sizes="100vw">
+    <source media="(max-width: 767px)" srcset="img/render-hero-portrait-800.jpg 800w, img/render-hero-portrait-1200.jpg 1200w" sizes="100vw">
+    <source type="image/webp" srcset="img/render-hero-wide-1600.webp 1600w, img/render-hero-wide-2400.webp 2400w" sizes="100vw">
+    <img src="img/render-hero-wide-1600.jpg" width="1600" height="900" alt="Illustrative 3D render, not a customer car: a dark supercar under a hexagon LED ceiling on a checkered floor" data-pt-alt="Render 3D ilustrativo, não é carro de cliente: um superesportivo escuro debaixo de um teto de LED hexagonal, num piso quadriculado" loading="lazy" decoding="async">
+  </picture>
+  <figcaption class="cine-label"><span data-pt="Render 3D ilustrativo">3D render, illustrative</span></figcaption>
+</figure>
+
 <!-- SERVICES: one big proof (before/after), the rest grouped -->
 <section class="services" id="services" aria-labelledby="services-title">
   <div class="wrap">
@@ -133,6 +144,16 @@ if(l==='pt'){d.lang='pt-BR';d.className+=' i18n-wait';setTimeout(function(){d.cl
     </div>
   </div>
 </section>
+
+<!-- CINEMATIC BREAK 2: hood and windshield close-up (illustrative) -->
+<figure class="cine cine-b" data-cine>
+  <picture>
+    <source media="(max-width: 767px)" type="image/webp" srcset="img/render-detail-1000.webp" sizes="100vw">
+    <source type="image/webp" srcset="img/render-detail-1000.webp 1000w, img/render-detail-1800.webp 1800w" sizes="100vw">
+    <img src="img/render-detail-1800.jpg" width="1800" height="1013" alt="Illustrative 3D render, not a customer car: hexagon lights reflected on a glossy hood and windshield" data-pt-alt="Render 3D ilustrativo, não é carro de cliente: as luzes hexagonais refletidas no capô e no para-brisa" loading="lazy" decoding="async">
+  </picture>
+  <figcaption class="cine-label"><span data-pt="Render 3D ilustrativo">3D render, illustrative</span></figcaption>
+</figure>
 
 <!-- WHICH ONE: full-bleed row of his three cars, swipe on phones -->
 <section class="cars" id="cars" aria-labelledby="cars-title">
@@ -232,6 +253,15 @@ if(l==='pt'){d.lang='pt-BR';d.className+=' i18n-wait';setTimeout(function(){d.cl
   </div>
 </section>
 
+<!-- CINEMATIC BREAK 3: side profile in the dark (illustrative) -->
+<figure class="cine cine-c" data-cine>
+  <picture>
+    <source type="image/webp" srcset="img/render-side-1200.webp 1200w, img/render-side-2400.webp 2400w" sizes="100vw">
+    <img src="img/render-side-2400.jpg" width="2400" height="1029" alt="Illustrative 3D render, not a customer car: a supercar in profile in the dark, lit only by the hexagon ceiling and a blue floor strip" data-pt-alt="Render 3D ilustrativo, não é carro de cliente: um superesportivo de perfil no escuro, só com a luz do teto hexagonal e uma faixa azul no chão" loading="lazy" decoding="async">
+  </picture>
+  <figcaption class="cine-label"><span data-pt="Render 3D ilustrativo">3D render, illustrative</span></figcaption>
+</figure>
+
 <!-- CLOSER: his own caption, the DM, the founder -->
 <section class="ig" id="dm" aria-labelledby="ig-title">
   <div class="wrap">
@@ -278,6 +308,6 @@ if(l==='pt'){d.lang='pt-BR';d.className+=' i18n-wait';setTimeout(function(){d.cl
   <a class="btn btn-solid" href="https://ig.me/m/pitstopflorida" target="_blank" rel="noopener noreferrer"><svg class="ig-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle class="dot" cx="17.2" cy="6.8" r="1.1"/></svg><span data-pt="Chama no Direct">DM us on Instagram</span></a>
 </nav>
 
-<script src="js/site.js?v=7" defer></script>
+<script src="js/site.js?v=8" defer></script>
 </body>
 </html>

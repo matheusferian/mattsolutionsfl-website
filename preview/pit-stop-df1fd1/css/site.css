@@ -420,6 +420,32 @@ button { font: inherit; color: inherit; }
   .js .foot { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
 }
 
+/* ---------- Cinematic breaks: 3D renders of the hex studio (illustrative, never his work) ---------- */
+.cine { position: relative; margin: 0; overflow: hidden; background: #000; }
+.cine picture { display: block; width: 100%; height: 100%; }
+.cine img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.cine-a { aspect-ratio: 4 / 5; max-height: 92svh; }
+.cine-a img { object-position: 50% 60%; }
+.cine-b { aspect-ratio: 4 / 3; }
+.cine-b img { object-position: 56% 50%; }
+.cine-c { aspect-ratio: 16 / 10; }
+.cine-c img { object-position: 50% 55%; }
+@media (min-width: 768px) {
+  .cine-a { aspect-ratio: 16 / 9; max-height: 94svh; width: 100%; }
+  .cine-b { aspect-ratio: 21 / 9; }
+  .cine-c { aspect-ratio: 21 / 9; }
+}
+.cine-label {
+  position: absolute; z-index: 1; right: var(--gutter); bottom: 14px;
+  padding: 4px 8px; background: rgba(6, 7, 8, .8); color: var(--soft);
+  font-size: var(--t-xs); line-height: 1.3; letter-spacing: .02em;
+}
+/* one-time settle when the band scrolls in (only when JS armed it) */
+@media (prefers-reduced-motion: no-preference) {
+  .cine.is-armed img { transform: scale(1.07); opacity: .2; transition: transform 2.4s var(--ease), opacity 1.4s ease-out; }
+  .cine.is-armed.is-in img { transform: none; opacity: 1; }
+}
+
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
