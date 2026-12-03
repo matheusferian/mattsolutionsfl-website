@@ -677,3 +677,12 @@ button { font: inherit; color: inherit; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
 }
+
+/* Founder line (owner-approved 02/12) */
+.studio-founder { display: grid; gap: 6px; border-left: 2px solid var(--blue-text); padding-left: 16px; }
+.studio-founder-name { font-family: var(--f-display); text-transform: uppercase; letter-spacing: .04em; font-size: 1.05rem; }
+.studio-founder-name strong { font-weight: 800; }
+.studio-founder-name a { color: var(--blue-text); text-decoration: none; }
+.studio-founder-name a:hover, .studio-founder-name a:focus-visible { text-decoration: underline; }
+.studio-founder-text { color: var(--soft); font-size: .98rem; }
+@media (min-width: 900px) { .studio-founder { grid-column: 2; } }
